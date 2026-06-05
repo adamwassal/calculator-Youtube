@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+
+    <div class="calculator">
+        <input type="text" class="field">
+
+        <div class="buttons">
+            <!-- Row 1 -->
+            <button type="button" class="button btn-white" onclick="enterToField('%')">%</button>
+            <button type="button" class="button btn-white" onclick="enterToField('√')">√</button>
+            <button type="button" class="button btn-white" onclick="clearField()">CE</button>
+            <button type="button" class="button  btn-navy" onclick="deleteLast()">C</button>
+
+            <!-- Row 2 -->
+            <button type="button" class="button btn-grey" onclick="enterToField(7)">7</button>
+            <button type="button" class="button btn-grey" onclick="enterToField(8)">8</button>
+            <button type="button" class="button btn-grey" onclick="enterToField(9)">9</button>
+            <button type="button" class="button btn-red" onclick="enterToField('-')">−</button>
+
+
+            <!-- Row 3 -->
+            <button type="button" class="button btn-grey" onclick="enterToField(4)">4</button>
+            <button type="button" class="button btn-grey" onclick="enterToField(5)">5</button>
+            <button type="button" class="button btn-grey" onclick="enterToField(6)">6</button>
+            <button type="button" class="button btn-blue" onclick="enterToField('÷')">÷</button>
+
+            <!-- Row 4 -->
+            <button type="button" class="button btn-grey" onclick="enterToField(1)">1</button>
+            <button type="button" class="button btn-grey" onclick="enterToField(2)">2</button>
+            <button type="button" class="button btn-grey" onclick="enterToField(3)">3</button>
+            <button type="button" class="button btn-yellow" onclick="enterToField('×')">×</button>
+
+
+                        <!-- Row 5 -->
+            <button type="button" class="button btn-grey" onclick="enterToField('.')">.</button>
+            <button type="button" class="button btn-grey" onclick="enterToField(0)">0</button>
+            <button type="button" class="button btn-white" onclick="showResult()">=</button>
+            <button type="button" class="button btn-green" onclick="enterToField('+')">+</button>
+
+
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

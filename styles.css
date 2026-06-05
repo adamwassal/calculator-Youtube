@@ -1,0 +1,121 @@
+:root {
+  --bg-color: rgb(245, 247, 255);
+  --blue-color: rgb(35, 136, 255);
+  --grid: rgb(243, 245, 254);
+
+  /* bg-buttons */
+  --white-button: rgb(245, 247, 255);
+  --grey-button: rgb(216, 221, 240);
+  --navy-button: rgb(31, 43, 84);
+
+  /* text buttons */
+  --button-text: rgb(110, 118, 145);
+}
+
+* {
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  background-color: var(--bg-color);
+
+  background-image:
+    linear-gradient(var(--grid) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+
+  background-size: 40px 40px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.calculator {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 350px;
+  height: 500px;
+  background-color: rgb(255, 255, 255);
+  border-radius: 40px;
+  box-shadow: 0px 20px 30px rgba(0, 0, 0, 0.1);
+  padding: 30px;
+  gap: 20px;
+}
+
+.field {
+  background-color: var(--blue-color);
+  padding: 10px;
+  width: 280px;
+  outline: none;
+  border: none;
+  border-radius: 40px;
+  font-size: 30px;
+  color: white;
+  font-weight: bold;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+}
+
+.button {
+  padding: 20px;
+  border: none;
+  border-radius: 50%;
+  font-size: 24px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0px 3px 8px rgba(155, 177, 255, 0.3);
+  transition: transform 0.2s ease;
+}
+
+.button:hover {
+  transform: translateY(-2px);
+}
+
+.button.btn-white {
+  background-color: var(--white-button);
+  color: var(--button-text);
+}
+
+.button.btn-navy {
+  background-color: var(--navy-button);
+  color: white;
+  box-shadow: 0px 1px 8px var(--navy-button);
+}
+
+.button.btn-grey {
+  background-color: var(--grey-button);
+  color: var(--button-text);
+  box-shadow: 0px 1px 8px var(--grey-button);
+}
+
+.button.btn-red {
+  background-color: rgb(255, 68, 90);
+  color: white;
+  box-shadow: 0px 1px 8px rgb(255, 68, 90);
+}
+
+.button.btn-blue {
+  background-color: var(--blue-color);
+  color: white;
+  box-shadow: 0px 1px 8px var(--blue-color);
+}
+
+.button.btn-yellow {
+  background-color: rgb(255, 195, 0);
+  color: white;
+  box-shadow: 0px 1px 8px rgb(255, 195, 0);
+}
+
+
+.button.btn-green {
+  background-color: rgb(99, 222, 119);
+  color: white;
+  box-shadow: 0px 1px 8px rgb(99, 222, 119)
+}
